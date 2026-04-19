@@ -1,6 +1,6 @@
 import React from 'react';
 import './Hero.css';
-import Pic from './Hello.jpeg';
+import Pic from './assets/photo.jpeg';
 // ============================================================
 // HERO SECTION
 // Edit the following:
@@ -30,18 +30,18 @@ function Hero() {
 
           {/* EDIT: Change "Alex Morgan" to YOUR NAME */}
           <h1 className="hero__name fade-up fade-up-delay-2">
-            Hashaam<br /><span>Haroon</span>
+            Mavia<br /><span>Abbas</span>
           </h1>
 
           {/* EDIT: Change title / role */}
           <p className="hero__title fade-up fade-up-delay-3">
-            Frontend Web Developer
+            Aspiring Frontend Web Developer
           </p>
 
           {/* EDIT: Change this intro line */}
           <p className="hero__intro fade-up fade-up-delay-4">
-            I craft clean, responsive, and user-friendly web experiences
-            with modern tools and a passion for thoughtful design.
+            I create responsive, user-friendly, and visually appealing web interfaces using modern technologies,
+             focusing on performance, clean design, and user experience.
           </p>
 
           {/* ---- BUTTONS ---- */}
@@ -52,9 +52,10 @@ function Hero() {
             </a>
 
             {/* EDIT: Replace href with your actual CV file path, e.g. "/Alex_Morgan_CV.pdf" */}
-            <a href="./resume.pdf" download className="btn btn-outline">
-              Download CV
-            </a>
+            {/* Download CV button update */}
+          <a href="./resume1.pdf" download className="btn btn-outline">
+          Download CV
+</a>
           </div>
         </div>
 
@@ -68,7 +69,7 @@ function Hero() {
           */}
           <img
             src={Pic}
-            alt="Alex Morgan — Frontend Developer"
+            alt="Mavia Abbas — Frontend Developer"
             className="hero__image"
           />
           <div className="hero__image-ring" />

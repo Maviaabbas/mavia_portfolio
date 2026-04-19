@@ -33,7 +33,7 @@ function Navbar() {
         {/* ---- LOGO / YOUR NAME ---- */}
         {/* EDIT: Change "Alex Morgan" to your name */}
         <a href="#home" className="navbar__logo">
-          Hashaam<span>.</span>
+          Mavia<span>.</span>
         </a>
 
         {/* ---- DESKTOP LINKS ---- */}

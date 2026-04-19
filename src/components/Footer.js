@@ -14,11 +14,11 @@ function Footer() {
       <div className="container footer__inner">
 
         {/* EDIT: Change logo name */}
-        <a href="#home" className="footer__logo">Hashaam<span>.</span></a>
+        <a href="#home" className="footer__logo">Mavia<span>.</span></a>
 
         {/* EDIT: Change your name in the copyright line */}
         <p className="footer__copy">
-          © {year} Hashaam Haroon. All rights reserved.
+          © {year} Mavia Abbas. All rights reserved.
         </p>
 
         <p className="footer__tag">Designed & Built with ♥</p>

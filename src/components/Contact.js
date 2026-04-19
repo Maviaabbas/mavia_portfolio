@@ -15,22 +15,28 @@ const contactInfo = [
     icon: '✉️',
     label: 'Email',
     // EDIT: Your email address
-    value: 'developers.hub42630@gmail.com',
-    href: 'mailto:developers.hub42630@gmail.com',
+    value: 'mavia2007@gmail.com',
+    href: 'mailto:mavia2007@gmail.com',
   },
   {
     icon: '📞',
     label: 'Phone',
     // EDIT: Your phone number
-    value: '+92 3004263040',
-    href: 'tel:+923004263040',
+    value: '+92 3314420575',
+    href: 'tel:+923314420575',
   },
+  {
+  icon: '💼',
+  label: 'LinkedIn',
+  value: 'linkedin.com/in/Maviaabbas',
+  href: 'https://www.linkedin.com/in/Maviaabbas',
+},
   {
     icon: '🐙',
     label: 'GitHub',
     // EDIT: Your GitHub handle and URL
-    value: 'github.com/hashaam42630-design',
-    href: 'https://github.com/hashaam42630-design',
+    value: 'github.com/Maviaabbas',
+    href: 'https://github.com/Maviaabbas',
   },
 ];
 
